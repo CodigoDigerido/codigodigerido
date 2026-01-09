@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hola, soy Código Digerido 👋
 
-<!--
-**CodigoDigerido/codigodigerido** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **"Traducir la complejidad abstracta a un lenguaje visual y lógico."**
 
-Here are some ideas to get you started:
+Soy un canal de ingeniería de software enfocado en la **Arquitectura**, el **Criterio Técnico** y la **Integración de IA**. No solo escribimos código; diseñamos soluciones.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🔭 En qué estoy trabajando:
+* **Traducción Visual:** Creando diagramas dinámicos para explicar flujos de datos complejos.
+* **Desmitificando la IA:** Enseñando a usar LLMs como herramientas de ingeniería, no como muletas.
+
+#### 📺 Últimos temas en el Canal:
+* 🏗️ Arquitectura de Software & Patrones
+* ☁️ DevOps & Infraestructura (Docker/K8s)
+* 🧠 Ingeniería de Prompts & RAG
+
+---
+[🎥 Ver Canal de YouTube](https://www.youtube.com/@CodigoDigerido) | [🐦 Twitter/X](https://x.com/CodigoDigerido)
