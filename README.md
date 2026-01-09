@@ -14,4 +14,4 @@ Soy un canal de ingeniería de software enfocado en la **Arquitectura**, el **Cr
 * 🧠 Ingeniería de Prompts & RAG
 
 ---
-[🎥 Ver Canal de YouTube](https://www.youtube.com/@CodigoDigerido) | [🐦 Twitter/X](https://x.com/CodigoDigerido)
+[🎥 Ver Canal de YouTube](https://www.youtube.com/@CodigoDigerido) | [🐦 Twitter/X](https://x.com/CodigoDigerido) | [🎵 TikTok](https://www.tiktok.com/@codigodigerido) | [📷 Instagram](https://www.instagram.com/codigodigerido)
