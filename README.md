@@ -1,17 +1,16 @@
-### Hola, soy Código Digerido 👋
+# 👋 Hola, esto es Código Digerido.
 
-> **"Traducir la complejidad abstracta a un lenguaje visual y lógico."**
+> **"La arquitectura invisible del software, revelada."**
 
-Soy un canal de ingeniería de software enfocado en la **Arquitectura**, el **Criterio Técnico** y la **Integración de IA**. No solo escribimos código; diseñamos soluciones.
+Este repositorio no es un almacén de scripts. Es la biblioteca de **Modelos Mentales** y **Recursos Visuales** del canal. Aquí encontrarás la lógica detrás de las animaciones y los "Blueprints" (planos) de los sistemas que analizamos.
 
-#### 🔭 En qué estoy trabajando:
-* **Traducción Visual:** Creando diagramas dinámicos para explicar flujos de datos complejos.
-* **Desmitificando la IA:** Enseñando a usar LLMs como herramientas de ingeniería, no como muletas.
+## 🔭 Misión
+Democratizar la ingeniería de software compleja (Bajo Nivel, Protocolos, Sistemas Distribuidos) a través de la **narrativa visual**.
 
-#### 📺 Últimos temas en el Canal:
-* 🏗️ Arquitectura de Software & Patrones
-* ☁️ DevOps & Infraestructura (Docker/K8s)
-* 🧠 Ingeniería de Prompts & RAG
+## 📂 Qué encontrarás aquí:
+- 🗺️ **Diagramas de Arquitectura:** Los esquemas de alta resolución usados en los videos (HTTP Flows, Docker Internals).
+- 🧠 **Prompts de Ingeniería:** Las instrucciones exactas para replicar estas arquitecturas usando IA.
+- 🧪 **Laboratorio:** Pruebas de concepto y benchmarks que respaldan los datos de los videos.
 
 ---
-[🎥 Ver Canal de YouTube](https://www.youtube.com/@CodigoDigerido) | [🐦 Twitter/X](https://x.com/CodigoDigerido) | [🎵 TikTok](https://www.tiktok.com/@codigodigerido) | [📷 Instagram](https://www.instagram.com/codigodigerido)
+[🎥 YouTube](https://www.youtube.com/@CodigoDigerido) | [🐦 Twitter/X](https://x.com/CodigoDigerido) |
