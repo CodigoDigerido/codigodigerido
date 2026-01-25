@@ -1,16 +1,16 @@
-# 👋 Hola, esto es Código Digerido.
+# 🧠 El Segundo Cerebro de Código Digerido
 
-> **"La arquitectura invisible del software, revelada."**
+> **"Documentando la lógica para no depender de la memoria."**
 
-Este repositorio no es un almacén de scripts. Es la biblioteca de **Modelos Mentales** y **Recursos Visuales** del canal. Aquí encontrarás la lógica detrás de las animaciones y los "Blueprints" (planos) de los sistemas que analizamos.
+Este repositorio es mi **Bitácora de Ingeniería**. Aquí almaceno los modelos mentales, diagramas de arquitectura y pruebas de concepto que desarrollo para los videos del canal.
 
-## 🔭 Misión
-Democratizar la ingeniería de software compleja (Bajo Nivel, Protocolos, Sistemas Distribuidos) a través de la **narrativa visual**.
+No es un portafolio de tutoriales, es una colección de **"Blueprints"** (Planos) para entender cómo funcionan los sistemas reales.
 
-## 📂 Qué encontrarás aquí:
-- 🗺️ **Diagramas de Arquitectura:** Los esquemas de alta resolución usados en los videos (HTTP Flows, Docker Internals).
-- 🧠 **Prompts de Ingeniería:** Las instrucciones exactas para replicar estas arquitecturas usando IA.
-- 🧪 **Laboratorio:** Pruebas de concepto y benchmarks que respaldan los datos de los videos.
+## 📂 Mi Archivo Personal:
+- 🗺️ **Mapas Visuales:** Los esquemas de arquitectura que uso para estudiar.
+- 🧪 **Playground:** Código sucio de mis experimentos para validar teorías (Benchmarks, PoCs).
+- 🤖 **Prompts:** Las instrucciones que uso para que la IA me explique conceptos difíciles.
 
 ---
-[🎥 YouTube](https://www.youtube.com/@CodigoDigerido) | [🐦 Twitter/X](https://x.com/CodigoDigerido) |
+*"Aprendiendo en público."*
+[🎥 YouTube](https://www.youtube.com/@CodigoDigerido) | [🐦 Twitter/X](https://x.com/CodigoDigerido)
